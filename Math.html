@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math in js</title>
+</head>
+<body>
+    <button onclick="getOPT()">getOPT</button>
+</body>
+<script>
+        var x=Math.PI;
+        document.write("<h1>" + x + "</h1>");
+
+     var x=Math.round(3.6);
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.pow(2,3);
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.sqrt(4);
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.abs(-10);
+     document.write("<h1>" + x + "</h1>");
+  
+     var x=Math.ceil(3.1);
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.floor(3.8);
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.min(3,2,11);
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.max(3,2,11);
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.random();
+     document.write("<h1>" + x + "</h1>");
+
+     var x=Math.floor(Math.random() * 10000);
+     document.write("<h1>" + x + "</h1>");
+
+    function getOPT()
+    {
+        var x=Math.random() * 10000;
+        alert(x);
+        var opt=Math.floor(x);
+        document.write(opt);
+
+    }
+
+</script>
+</html>

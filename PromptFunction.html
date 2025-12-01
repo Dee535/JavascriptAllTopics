@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Function</title>
+</head>
+<body>
+    Name:<i id="result"></i>
+    <br><br>
+   <button onclick="Call()">Call</button>
+</body>
+<script>
+     function Call()
+     {
+        var name=prompt("Enter your name");
+        document.getElementById("result").innerHTML=name;
+     }
+
+  
+</script>
+</html>

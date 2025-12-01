@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caps Lock On and Off in javascript</title>
+    <style>
+       form{
+        border: 1px solid black;
+        width: 400px;
+       }
+       #alert{
+        color: red;
+        font-size: 25px;
+       }
+    </style>
+</head>
+<body>
+     <form action="">
+        <p>
+            <h1>WSCube Tech<br> Registration Form</h1>
+        </p>
+        <p>
+            <label for="">User Name</label>
+            <input type="text" id="username" placeholder="UserName">
+        </p>
+        <p>
+            <label for="">Password</label>
+            <input type="password" id="password" placeholder="Password">
+        </p>
+        <p>
+            <label for="">Confirm_Password</label>
+            <input type="password" id="confirm_password" placeholder="Confirm Password">
+            <error id="alert"></error>
+        </p>
+     </form>
+</body>
+<script>
+     window.addEventListener("keyup",event=>{
+        var isCaps=event.getModifierState("CapsLock");
+        if(isCaps)
+       {
+           document.getElementById("alert").innerHTML="Warning! CapsLock is ON";
+       }
+       else
+       {
+        document.getElementById("alert").innerHTML="";
+       }
+     })
+</script>
+</html>

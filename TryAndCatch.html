@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Try and Catch in Javascript</title>
+</head>
+<body>
+     <button onclick="test()">Click Me</button>
+     <h1 id="res"></h1>
+</body>
+<script>
+    function test()
+    {
+       try{
+          var number=5;
+          var x = number.toUpperCase();
+          document.getElementById("res").innerHTML=x;
+
+       }
+       catch(err){
+           document.getElementById("res").innerHTML=err;
+       }
+    }
+</script>
+</html>

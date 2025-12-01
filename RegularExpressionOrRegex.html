@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regular Expression or Regex in javascript</title>
+</head>
+<body>
+    <button onclick="execfunction()">execfunction</button>
+    <button onclick="testfunction()">testfunction</button>
+    <button onclick="tostringfunction()">toStringfunction</button>
+    <button onclick="builtinregex()">builtinregex</button>
+
+
+</body>
+<script>
+    var pattern=/[a-z][0-9]/i;
+    var str="WsCub123Tech";
+    var pattern1=new RegExp("[a-z][A-Z][0-9]","ig");
+
+    var builtinregex1= /(?=.*[A-Z])/ ;
+    var str1="wsCubeTech";
+
+    function execfunction()
+    {
+        console.log(pattern.exec(str));
+
+    }
+    function testfunction()
+    {
+        console.log(pattern.test(str));
+    }
+    function tostringfunction()
+    {
+        console.log(pattern1.toString());
+    }
+
+
+    function builtinregex()
+    {
+        console.log(builtinregex1.test(str1));
+    } 
+
+
+</script>
+</html>

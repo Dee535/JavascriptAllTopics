@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Print Function in javascript</title>
+</head>
+<body id="body">
+    <center>
+     <div>
+        <img src="Images/TU.png" width="500px">
+     </div>
+     <h1>Window print</h1>
+     <p id="data">
+        window.print() is a built-in JavaScript method used to open the browser’s print dialog 
+        box. When this function is called, the browser immediately displays the print window, 
+        allowing the user to print the current webpage or save it as a PDF. It does not require 
+        any parameters and is commonly used in applications where users need to print invoices, 
+        receipts, reports, certificates, or specific sections of a webpage.This method is usua
+        lly triggered by a button click,. When executed, the browser uses the page’s current 
+        layout, including CSS styling. For better control, developers often use print-specific
+         CSS by writing rules inside @media print { ... }. This allows hiding unnecessary eleme
+         nts like navigation bars, buttons, or advertisements during printi ng.window.print() is
+          simple but very useful because it works across almost all moder n browsers without addi
+          tional libraries. It runs synchronously, meaning the script waits until the print dial
+          og is opened. However, it only works when called in resp onse to a user action; brow
+          sers may block it if triggered automatically.Overall, window.print() provides an easy
+           and reliable way to allow users to print webpage content with minimal JavaScript code
+            and full browser support.
+     </p>
+     <button onclick="PrintPage()">Print Page</button>
+
+      <p>
+        window.print() is a built-in JavaScript method used to open the browser’s print dialog 
+        box. When this function is called, the browser immediately displays the print window, 
+        allowing the user to print the current webpage or save it as a PDF. It does not require 
+        any parameters and is commonly used in applications where users need to print invoices, 
+        receipts, reports, certificates, or specific sections of a webpage.This method is usua
+        lly triggered by a button click,. When executed, the browser uses the page’s current 
+        layout, including CSS styling. For better control, developers often use print-specific
+         CSS by writing rules inside @media print { ... }. This allows hiding unnecessary eleme
+         nts like navigation bars, buttons, or advertisements during printi ng.window.print() is
+          simple but very useful because it works across almost all moder n browsers without addi
+          tional libraries. It runs synchronously, meaning the script waits until the print dial
+          og is opened. However, it only works when called in resp onse to a user action; brow
+          sers may block it if triggered automatically.Overall, window.print() provides an easy
+           and reliable way to allow users to print webpage content with minimal JavaScript code
+            and full browser support.
+     </p>
+     </center>
+</body>
+<script>
+      function PrintPage()
+      {
+         var body=document.getElementById("body").innerHTML;
+         var data=document.getElementById("data").innerHTML;
+         document.getElementById("body").innerHTML=data;
+         window.print();
+         document.getElementById("body").innerHTML=body;
+ 
+
+      
+
+         //window.print()
+      }
+</script>
+</html>

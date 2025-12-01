@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Try,Catch and Throw in javascript</title>
+</head>
+<body>
+    Please enter a number between 5 and 10<br>
+    <input type="" name="" id="num"><br>
+    <button onclick="test()">Click Me</button><br>
+    <h1 id="res"></h1>
+</body>
+<script>
+   function test()
+   {
+    var num=document.getElementById("num");
+    var data=num.value;
+    try{
+         if(isNaN(data))
+         {
+            throw "it is not a number";
+         }
+         else
+         {
+            if(data < 5 || data > 10)
+           {
+               throw "Number is out of range";
+           }
+           else
+           {
+               throw "";
+           }
+         }
+    }
+    catch(errormessage)
+    {
+           document.getElementById("res").innerHTML=errormessage;
+    }
+    finally
+    {
+        num.value="";
+    }
+    
+   }
+      
+</script>
+</html>

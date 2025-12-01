@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White space or blank space validation using regex </title>
+     <style>
+        form{
+            border: 1px solid black;
+            width: 400px;
+            margin: auto;
+        }
+        #alert-caps{
+            color: red;
+        }
+     </style>
+</head>
+<body>
+    <form action>
+        <p>
+            <h1>WSCube Tech<br>Registratin Form</h1>
+        </p>
+        <p>
+            <label for="">UserName</label>
+            <input type="text" id="username" name="username" onkeyup="white(this.value)">
+        </p>
+        <p>
+            <label for="">Password</label>
+            <input type="password" id="password" name="password" onkeyup="white(this.value)">
+        </p>
+        <p>
+            <label for="">Confirm_Password</label>
+            <input type="password" id="confirm_password" name="confirm_password">
+        </p>
+        <p>
+           
+            <input type="submit" id="submit" value="SUBMIT"><br>
+             <error id="alert-caps"></error>
+        </p>
+
+    </form>
+</body>
+<script>
+   var pattern=/\s/g;
+   var alert=document.getElementById("alert-caps");
+    
+   function white(data)
+   {
+       var isSpace=pattern.test(data);
+       if(isSpace)
+       {
+          alert.innerHTML="White space is not allowed";
+       }
+       else
+       {
+           alert.innerHTML="";
+       }
+   }
+</script>
+</html>

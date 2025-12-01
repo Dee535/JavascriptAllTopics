@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Operator in javascript</title>
+</head>
+<body>
+    <h1 id="res" style="margin: 50px auto; width: 300px;"></h1>
+    <button onclick="equalto()">equalto</button>
+    <button onclick="Plusequalto()">Plusequalto</button>
+    <button onclick="Minusequalto()">Minusequalto</button>
+    <button onclick="Multiplyequalto()">Multiplyequalto</button>
+    <button onclick="Divideequalto()">Divideequalto</button>
+    <button onclick="Modulusequalto()">Modulusequalto</button>
+</body>
+<script>
+      var a=5;
+      function equalto()
+       {
+          var z=a;
+          document.getElementById("res").innerHTML=z;    
+       }
+       function Plusequalto()
+       {
+           var z=6;
+           z+=a;
+           document.getElementById("res").innerHTML=z;
+       }
+       function Minusequalto()
+       {
+        var z=6;
+        z-=a;
+        document.getElementById("res").innerHTML=z;
+       }
+       function Multiplyequalto()
+       {
+        var z=6;
+        z*=a;
+        document.getElementById("res").innerHTML=z;
+       }
+       function Divideequalto()
+       {
+        var z=6;
+        z/=a;
+        document.getElementById("res").innerHTML=z;
+       }
+       function Modulusequalto()
+       {
+        var z=6;
+        z%=a;
+        document.getElementById("res").innerHTML=z;
+       }
+</script>
+</html>

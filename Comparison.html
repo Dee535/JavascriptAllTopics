@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison Operator in javascript</title>
+</head>
+<body>
+    <h1 id="greaterthan"></h1>
+    <h1 id="lessthan"></h1>
+    <h1 class="greaterthanequalto"></h1>
+    <h1 id="lessthanequalto"></h1>
+    <h1 id="equalto"></h1>
+    <h1 id="notequalto"></h1>
+
+    <button onclick="greaterthan()">greaterthan</button>
+    <button onclick="lessthan()">lessthan</button>
+    <button onclick="greaterthanequalto()">greaterthanequalto</button>
+    <button onclick="lessthanequalto()">lessthanequalto</button>
+    <button onclick="equalto()">equalto</button>
+    <button onclick="notequalto()">notequalto</button>
+</body>
+<script>
+    var x=18;
+    var y=12;
+    var z;
+    function greaterthan()
+    {
+        z=x>y;
+        document.getElementById("greaterthan").innerHTML=z;
+    }
+    function lessthan()
+    {
+        z=x<y;
+        document.getElementById("lessthan").innerHTML=z;
+    }
+    function greaterthanequalto()
+    {
+        z= x>=y;
+        document.getElementsByClassName("greaterthanequalto")[0].innerHTML=z;
+    }
+    function lessthanequalto()
+    {
+        z= x <=y;
+        document.getElementById("lessthanequalto").innerHTML=z;
+    }
+    function equalto()
+    {
+        z = x==y;
+        document.getElementById("equalto").innerHTML=z;
+    }
+    function notequalto()
+    {
+        z= x!=y;
+        document.getElementById("notequalto").innerHTML=z;
+    }
+</script>
+</html>

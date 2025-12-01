@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of methods</title>
+</head>
+<body>
+    <h1 id="res"></h1>
+    <button onclick="pop()">POP</button>
+    <button onclick="push()">PUSH</button>
+    <button onclick="slice()">SLICE</button>
+    <button onclick="reverse()">Reverse</button>
+    <button onclick="shift()">SHIFT</button>
+</body>
+<script>
+    var fruits=["Mango","Apple","Pineapple","Banana"];
+    var demo=fruits;
+    document.getElementById("res").innerText=demo;
+
+    function pop()
+    {
+        demo.pop();
+        document.getElementById("res").innerText=demo;
+    }
+    function push()
+    {
+        var x=prompt("Enter a fruit","");
+        demo.push(x);
+        document.getElementById("res").innerText=demo;
+    }
+    function slice()
+    {
+        var x=demo.slice(1,2);
+        document.getElementById("res").innerText=x;
+    }
+    function reverse()
+    {
+        demo.reverse();
+        document.getElementById("res").innerText=demo;
+    }
+    function shift()
+    {
+        var x=demo.shift(1);
+        document.getElementById("res").innerText=x;
+    }
+</script>
+</html>

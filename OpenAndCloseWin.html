@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open and Close Window in js</title>
+</head>
+<body>
+    <button onclick="Openwin()">Open WSCube Tech</button>
+    <button onclick="Closewin()">Close WSCube Tech</button>
+</body>
+<script>
+    var win;
+    var win2;
+    function Openwin()
+    {
+        win=window.open("https://www.wscubetech.com/","width=500px","height=500px");
+        win2=window.open();
+    }
+    function Closewin()
+    {
+        win.close();
+        win2.close();
+    }
+</script>
+</html>

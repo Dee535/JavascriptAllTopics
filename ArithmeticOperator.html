@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arithmetic Operator</title>
+</head>
+<body>
+    <h1 class="add"></h1>
+    <h1 class="substract"></h1>
+    <h1 id="multiply"></h1>
+    <h1 id="division"></h1>
+    <h1 class="modulus"></h1>
+    <h1 class="increment"></h1>
+    <h1 class="decrement"></h1>
+    <button onclick="Add()">Addition</button>
+    <button onclick="Substract()">Substraction</button>
+    <button onclick="Multiply()">Multiplication</button>
+    <button onclick="division()">Division</button>
+    <button onclick="modulus()">Modulus</button>
+    <button onclick="increment()">Increment</button>
+    <button onclick="decrement()">Decrement</button>
+</body>
+<script>
+   var a=6;
+   var b=5;
+   var c;
+   function Add()
+   {
+       c=a+b;
+       document.getElementsByClassName("add")[0].innerHTML=c;
+   }
+   function Substract()
+   {
+    var c=a-b;
+    document.getElementsByClassName("substract")[0].innerHTML=c;
+   }
+   function Multiply()
+   {
+      c=a*b;
+      document.getElementById("multiply").innerHTML=c;
+
+   }
+   function division()
+   {
+    c=a/b;
+    document.getElementById("division").innerHTML=c;
+   }
+
+   function modulus()
+   {
+    c=a%b;
+    document.getElementsByClassName("modulus")[0].innerHTML=c;
+   }
+   function increment()
+   {
+    c=a++;
+    document.getElementsByClassName("increment")[0].innerHTML=c;
+   }
+   function decrement()
+   {
+    c=a--;
+    document.getElementsByClassName("decrement")[0].innerHTML=c;
+   }
+</script>
+</html>

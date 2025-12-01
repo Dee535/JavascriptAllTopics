@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screen Object in js</title>
+</head>
+<body>
+    <button onclick="avlheight()">Avl height</button>
+    <button onclick="totalheight()">Total height</button>
+    <button onclick="avlwidth()">Avl width</button>
+    <button onclick="totalwidth()">Total width</button>
+    <button onclick="pixeldepth()">PixelDepth</button>
+    <button onclick="colordepth()">colorDepth</button>
+</body>
+<script>
+     function avlheight()
+     {
+        var height=screen.availHeight + "px";
+        alert(height);
+     }
+     function totalheight()
+     {
+        var height=screen.height + "px";
+        alert(height);
+     }
+     function avlwidth()
+     {
+        var width=screen.availWidth + "px";
+        alert(width);
+     }
+     function totalwidth()
+     {
+        var width=screen.width + "px";
+        alert(width);
+     }
+     function pixeldepth()
+     {
+        var pixeldepth=screen.pixelDepth + "px";
+        alert(pixeldepth);
+     }
+     function colordepth()
+     {
+        var colordepth=screen.colorDepth + "px";
+        alert(colordepth);
+     }
+</script>
+</html>

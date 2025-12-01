@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>this Keyword in javascript</title>
+</head>
+<body>
+    <button onclick="this.style.background='red'">Click me to hide me</button>
+    <button onclick="remove(this)">remove</button>
+</body>
+<script>
+    var person={
+        firstName:"Bhagirath",
+        secondName:"Giri",
+        fullName:function()
+        {
+           return this.firstName + this.secondName;
+        }
+    };
+    document.write("<h1>" + person.fullName() + "</h1>");
+
+
+    function remove(elem)
+    {
+         elem.style.display="none";
+    }
+</script>
+</html>
